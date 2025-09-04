@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Webpage Highlighter</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            padding: 15px; 
+            width: 220px; 
+            margin: 0;
+        }
+        h3 { 
+            margin: 0 0 15px 0; 
+            color: #333; 
+            text-align: center;
+        }
+        button { 
+            width: 100%; 
+            padding: 12px; 
+            margin-bottom: 8px; 
+            border: none;
+            border-radius: 4px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        #highlightBtn {
+            background-color: #4CAF50;
+            color: white;
+        }
+        #highlightBtn:hover {
+            background-color: #45a049;
+        }
+        #clearBtn {
+            background-color: #f44336;
+            color: white;
+        }
+        #clearBtn:hover {
+            background-color: #da190b;
+        }
+        .info {
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h3>Text Highlighter</h3>
+    <button id="highlightBtn">Highlight Selected Text</button>
+    <button id="clearBtn">Clear All Highlights</button>
+    <div class="info">Select text on the page, then click highlight button</div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
